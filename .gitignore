@@ -31,3 +31,17 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# CineLocal Python Engine
+engine/.venv/
+engine/__pycache__/
+engine/**/__pycache__/
+engine/.pytest_cache/
+engine/.ruff_cache/
+engine/data/
+engine/artifacts/*
+!engine/artifacts/benchmark_results.json
+*.egg-info/
+*.pyc
+docs/GSoC_2027_Pitch.md
+
