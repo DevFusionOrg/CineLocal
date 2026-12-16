@@ -1,0 +1,61 @@
+{
+  "dataset": "ml-latest-small",
+  "num_movies": 9742,
+  "num_eval_users": 300,
+  "models": {
+    "Popularity": {
+      "HR@10": 0.3033,
+      "Recall@10": 0.0408,
+      "NDCG@10": 0.0681,
+      "HR@20": 0.4333,
+      "Recall@20": 0.0741,
+      "NDCG@20": 0.0739,
+      "p50_latency_ms": 0.04,
+      "p95_latency_ms": 0.06
+    },
+    "GenreHeuristic_v0_1": {
+      "HR@10": 0.1667,
+      "Recall@10": 0.0149,
+      "NDCG@10": 0.027,
+      "HR@20": 0.24,
+      "Recall@20": 0.0256,
+      "NDCG@20": 0.0283,
+      "p50_latency_ms": 2.37,
+      "p95_latency_ms": 4.69
+    },
+    "TwoTower_FP32_ONNX": {
+      "HR@10": 0.3,
+      "Recall@10": 0.0532,
+      "NDCG@10": 0.0554,
+      "HR@20": 0.49,
+      "Recall@20": 0.1015,
+      "NDCG@20": 0.0723,
+      "p50_latency_ms": 0.33,
+      "p95_latency_ms": 0.51
+    },
+    "TwoTower_INT8_ONNX": {
+      "HR@10": 0.2967,
+      "Recall@10": 0.0545,
+      "NDCG@10": 0.0556,
+      "HR@20": 0.49,
+      "Recall@20": 0.1,
+      "NDCG@20": 0.072,
+      "p50_latency_ms": 0.35,
+      "p95_latency_ms": 0.52
+    }
+  },
+  "artifact_sizes_mb": {
+    "recommender_fp32_onnx": 0.065,
+    "recommender_int8_onnx": 0.022,
+    "text_encoder_fp32_onnx": 86.225,
+    "text_encoder_int8_onnx": 21.856,
+    "item_cf_embeddings_fp32_npy": 2.379,
+    "item_cf_embeddings_int8_npz": 0.636,
+    "item_semantic_embeddings_int8_npz": 3.347,
+    "catalog_sqlite": 2.324
+  },
+  "hybrid_search_latency_ms": {
+    "p50": 15.81,
+    "p95": 17.55
+  }
+}

@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MovieLens"
+rootProject.name = "CineLocal"
 include(":app")
